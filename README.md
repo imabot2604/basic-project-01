@@ -1,2 +1,9 @@
 # basic-project-01
-A basic project repository (basic-project-01)
+
+This is a basic project repository created automatically.
+
+## How to run
+
+```bash
+python3 main.py
+```
